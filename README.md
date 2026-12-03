@@ -9,8 +9,3 @@ A scientific calculator in plain HTML, CSS and JavaScript. No build step, no dep
 - Keyboard support, light/dark themes
 - Safe custom expression parser (no `eval`)
 
-## Run
-Open `index.html` in a browser.
-
-## Publish on GitHub Pages
-Repo Settings > Pages > Deploy from branch > `main` / root.
