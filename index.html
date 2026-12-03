@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculator</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&family=Fraunces:opsz,wght@9..144,300&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="calc" aria-label="Scientific calculator">
+  <div class="bar">
+    <button class="chip" id="angle" aria-pressed="false" title="Angle unit">DEG</button>
+    <button class="chip" id="inv" aria-pressed="false" title="Inverse functions">Inv</button>
+    <span class="sp"></span>
+    <button class="chip" id="hbtn" aria-pressed="false">History</button>
+    <button class="chip" id="theme" aria-label="Switch theme">Theme</button>
+  </div>
+  <section class="screen" aria-live="polite">
+    <div class="expr" id="expr"></div>
+    <div class="res" id="res">0</div>
+  </section>
+  <div class="mem">
+    <button class="k mm" data-m="mc">MC</button><button class="k mm" data-m="mr">MR</button>
+    <button class="k mm" data-m="m+">M+</button><button class="k mm" data-m="m-">M−</button>
+  </div>
+  <div class="keys" id="keys"></div>
+  <div class="hist" id="hist"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
